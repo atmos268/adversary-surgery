@@ -330,6 +330,16 @@ body {
   border-radius: 2px;
 }
 
+/* Short accent bar used to separate subsections */
+.subsection-divider {
+  width: 60px;
+  height: 3px;
+  background: var(--gradient-accent);
+  border-radius: 2px;
+  border: none;
+  margin: 40px auto 24px auto;
+}
+
 /* Content Improvements */
 .content.has-text-justified {
   font-size: 1.1rem;
